@@ -77,10 +77,3 @@ first_line: хари харайе намах̣ кр̣ш̣н̣а джа̄дава
 
 Желая обрести прибежище лотосоподобных стоп Шри Гуру и вайшнавов, Нароттам Дас поет *санкиртану* Святого Имени!
 
-
-[Шрила Говинда Махарадж](https://soundcloud.com/bharatimaharaj/govinda-maharaj-hari-haraye)
-
-[Навадвип Дхам](https://soundcloud.com/bharatimaharaj/navadwip-scsm-hari-haraye)
-
-[Шрила Авадхут Махарадж](https://soundcloud.com/bharatimaharaj/avadxut-maxaradzh-xari-xaraje)
-

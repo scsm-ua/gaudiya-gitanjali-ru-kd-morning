@@ -121,8 +121,3 @@ first_line: джайа джайа гурудевер а̄рати уджвала
 
 О мой владыка, проявление милости Шри Гауранги, пожалуйста, будь милостив ко мне! Твой ничтожный слуга молит об этом, поклоняясь тебе.
 
-
-[Навадвип Дхам](https://soundcloud.com/bharatimaharaj/navadwip-scsm-jaya-jaya)
-
-[Каракас Дхам](https://soundcloud.com/bharatimaharaj/shchsm-karakas-dzhaya-dzhaya)
-
