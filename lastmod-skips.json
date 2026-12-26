@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "commits": {
+    "2809feff564500c6de98ecc712e79bedc36a9a2e": {
+      "date": "2026-01-02",
+      "subject": "Using songbook parsing lib (#3)",
+      "files": [
+        "songs/cheto-darpana-marjanam.md"
+      ]
+    },
+    "847ae5012b63d406d7d61efde1e70a780b635978": {
+      "date": "2024-08-10",
+      "subject": "Tracks (#5)",
+      "files": [
+        "songs/gurudeva-kripa-bindu-diya-kara-ei-dase.md",
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/jashomati-nandana-vraja-vara-nagara.md",
+        "songs/jaya-guru-maharaja-jati-rajeshvara.md",
+        "songs/jaya-guru-maharaja-karuna-sagara.md",
+        "songs/jaya-jaya-gurudever-arati-ujjvala.md",
+        "songs/jaya-shiachinandana-sura-muni-vandana.md",
+        "songs/jiv-jago-jiv-jago-gaurachanda-bole.md",
+        "songs/kali-kukkura-kadana-jadi-chao-he.md",
+        "songs/udilo-aruna-puraba-bhage.md",
+        "songs/vande-ham-shri-guroh-shri-yuta-pada-kamalam.md"
+      ]
+    },
+    "8d49f56c01a810fa817da390e54b7cb3ae369c8d": {
+      "date": "2024-12-01",
+      "subject": "jaya-guru-maharaja-karuna-sagara: fix audio",
+      "files": [
+        "songs/jaya-guru-maharaja-karuna-sagara.md"
+      ]
+    },
+    "a3da769316eadb874718d6c8718c179b74746ade": {
+      "date": "2024-05-15",
+      "subject": "add audio tracks",
+      "files": [
+        "songs/gurudeva-kripa-bindu-diya-kara-ei-dase.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/jashomati-nandana-vraja-vara-nagara.md"
+      ]
+    },
+    "bc1793c403f61b8c361c37b6f7f0f714d3e4f647": {
+      "date": "2024-05-12",
+      "subject": "jashomati-nandana-vraja-vara-nagara: add soundcloud tracks",
+      "files": [
+        "songs/jashomati-nandana-vraja-vara-nagara.md"
+      ]
+    },
+    "bf6d4591ac7fbc863f426799123f25f1c8ac5f64": {
+      "date": "2024-05-15",
+      "subject": "add audio files",
+      "files": [
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/jashomati-nandana-vraja-vara-nagara.md",
+        "songs/jaya-guru-maharaja-jati-rajeshvara.md",
+        "songs/vande-ham-shri-guroh-shri-yuta-pada-kamalam.md"
+      ]
+    },
+    "c57e92521dc3daaa1d1b30d986d8c56315c77f62": {
+      "date": "2026-11-17",
+      "subject": "remove ebmeds",
+      "files": [
+        "songs/cheto-darpana-marjanam.md",
+        "songs/gurudeva-kripa-bindu-diya-kara-ei-dase.md",
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md",
+        "songs/hari-haraye-namah-krishna-yadavaya-namah.md",
+        "songs/jashomati-nandana-vraja-vara-nagara.md",
+        "songs/jaya-guru-maharaja-jati-rajeshvara.md",
+        "songs/jaya-guru-maharaja-karuna-sagara.md",
+        "songs/jaya-jaya-gurudever-arati-ujjvala.md",
+        "songs/jaya-shiachinandana-sura-muni-vandana.md",
+        "songs/jiv-jago-jiv-jago-gaurachanda-bole.md",
+        "songs/kali-kukkura-kadana-jadi-chao-he.md",
+        "songs/udilo-aruna-puraba-bhage.md",
+        "songs/vande-ham-shri-guroh-shri-yuta-pada-kamalam.md"
+      ]
+    },
+    "f1a9dbe4af367b4a0a7ba8fb7d6c9296494d01f8": {
+      "date": "2024-11-15",
+      "subject": "Update gurudeva-kripa-bindu-diya-kara-ei-dase.md: remove duplicate audio",
+      "files": [
+        "songs/gurudeva-kripa-bindu-diya-kara-ei-dase.md"
+      ]
+    },
+    "f7a3716ab3cd038898161d08610eb8bfbae47f6c": {
+      "date": "2024-11-15",
+      "subject": "Update hare-krishna-hare-krishna-krishna-krishna-hare-hare.md: remove duplicate audio",
+      "files": [
+        "songs/hare-krishna-hare-krishna-krishna-krishna-hare-hare.md"
+      ]
+    }
+  }
+}
